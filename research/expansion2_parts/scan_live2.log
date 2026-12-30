@@ -1,0 +1,31 @@
+Resuming: 3,509 requests already logged; 609 remain.
+Run logs: scans/20261204T073201Z-eb965184692148c9b42f38836cc0c012/
+credits_left at start: 934,599
+Starting scheme non-overlap...
+progress: 25/609 predictions, estimated credits_left 922,099
+progress: 50/609 predictions, estimated credits_left 911,299
+progress: 75/609 predictions, estimated credits_left 900,099
+progress: 100/609 predictions, estimated credits_left 889,749
+progress: 125/609 predictions, estimated credits_left 878,349
+progress: 150/609 predictions, estimated credits_left 867,249
+progress: 175/609 predictions, estimated credits_left 854,399
+progress: 200/609 predictions, estimated credits_left 843,799
+progress: 225/609 predictions, estimated credits_left 832,649
+progress: 250/609 predictions, estimated credits_left 821,499
+progress: 275/609 predictions, estimated credits_left 811,749
+progress: 300/609 predictions, estimated credits_left 798,049
+progress: 325/609 predictions, estimated credits_left 787,399
+progress: 350/609 predictions, estimated credits_left 777,749
+progress: 375/609 predictions, estimated credits_left 765,699
+progress: 400/609 predictions, estimated credits_left 754,349
+progress: 425/609 predictions, estimated credits_left 742,999
+progress: 450/609 predictions, estimated credits_left 731,249
+progress: 475/609 predictions, estimated credits_left 721,249
+progress: 500/609 predictions, estimated credits_left 710,249
+progress: 525/609 predictions, estimated credits_left 697,849
+progress: 550/609 predictions, estimated credits_left 686,649
+progress: 575/609 predictions, estimated credits_left 675,499
+progress: 600/609 predictions, estimated credits_left 665,799
+progress: 609/609 predictions, estimated credits_left 659,299
+credits_left at end: 658,999
+Completed 609 predictions.

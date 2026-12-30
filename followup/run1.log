@@ -1,0 +1,40 @@
+items to bill: 877; planned credits 268,890; ledger so far 0; cap 280,000; remaining cap 280,000
+all passages rebuilt and matched to plan sha256/word counts
+Run logs: followup/scans/20261204T123817Z-bbc75a47a7374cf08511b8bd961a9d44/
+credits_left at start: 501,216
+progress: 25/877 predictions; ledger 8,794; est. credits_left 492,422
+progress: 50/877 predictions; ledger 19,608; est. credits_left 481,608
+progress: 75/877 predictions; ledger 27,032; est. credits_left 474,184
+progress: 100/877 predictions; ledger 34,515; est. credits_left 466,701
+progress: 125/877 predictions; ledger 42,502; est. credits_left 458,714
+progress: 150/877 predictions; ledger 52,389; est. credits_left 448,827
+progress: 175/877 predictions; ledger 59,798; est. credits_left 441,418
+progress: 200/877 predictions; ledger 67,208; est. credits_left 434,008
+progress: 225/877 predictions; ledger 74,676; est. credits_left 426,540
+progress: 250/877 predictions; ledger 82,084; est. credits_left 419,132
+progress: 275/877 predictions; ledger 89,585; est. credits_left 411,631
+progress: 300/877 predictions; ledger 97,045; est. credits_left 404,171
+progress: 325/877 predictions; ledger 104,452; est. credits_left 396,764
+progress: 350/877 predictions; ledger 111,957; est. credits_left 389,259
+progress: 375/877 predictions; ledger 119,344; est. credits_left 381,872
+progress: 400/877 predictions; ledger 126,823; est. credits_left 374,393
+progress: 425/877 predictions; ledger 134,254; est. credits_left 366,962
+progress: 450/877 predictions; ledger 141,646; est. credits_left 359,570
+progress: 475/877 predictions; ledger 149,197; est. credits_left 352,019
+progress: 500/877 predictions; ledger 157,059; est. credits_left 344,471
+progress: 525/877 predictions; ledger 164,428; est. credits_left 337,102
+progress: 550/877 predictions; ledger 171,892; est. credits_left 329,638
+progress: 575/877 predictions; ledger 179,293; est. credits_left 322,237
+progress: 600/877 predictions; ledger 186,717; est. credits_left 314,813
+progress: 625/877 predictions; ledger 194,173; est. credits_left 307,357
+progress: 650/877 predictions; ledger 201,683; est. credits_left 299,847
+progress: 675/877 predictions; ledger 209,090; est. credits_left 292,440
+progress: 700/877 predictions; ledger 216,486; est. credits_left 285,044
+progress: 725/877 predictions; ledger 223,904; est. credits_left 277,626
+progress: 750/877 predictions; ledger 231,336; est. credits_left 270,194
+progress: 775/877 predictions; ledger 238,802; est. credits_left 262,728
+progress: 800/877 predictions; ledger 246,220; est. credits_left 255,310
+progress: 825/877 predictions; ledger 253,590; est. credits_left 247,940
+progress: 850/877 predictions; ledger 261,099; est. credits_left 240,431
+progress: 875/877 predictions; ledger 268,611; est. credits_left 232,919
+credits_left at end: 232,326; completed 877/877; ledger 269,204; balance drop 268,890

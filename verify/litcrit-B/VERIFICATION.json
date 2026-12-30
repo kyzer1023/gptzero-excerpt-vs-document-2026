@@ -1,0 +1,49 @@
+{
+  "source_id": "litcrit-B",
+  "url": "redacted",
+  "title": "redacted (literary-criticism article)",
+  "author": "redacted",
+  "venue": "literary-criticism journal (bibliographic record redacted)",
+  "print_date": "2017-10-01 (citation_publication_date)",
+  "online_since": "2019-06-12 (page Electronic reference; meta citation_online_date 2019/Jul/05)",
+  "language": "en; no translator credited",
+  "window": "non-overlap 300 words, words 3301-3600 (1-based)",
+  "window_sha256": "9e1d749c3ac893d2045462268e38a2ed9fb6a72549dbbafdf760cfc371ece6fc",
+  "text_sha256": "af4cc020a4ba7f549554ab7a4ee81ec499bdf8e83f6c33134014e811a3e4eb3c",
+  "fresh_extract_matches": true,
+  "logs": {
+    "verify/litcrit-B/20261204T074326Z-0cfef44bf1cf4b549b4d6b3d47b181fc/000001.json": {
+      "scheme": "full",
+      "input_sha256": "af4cc020a4ba7f549554ab7a4ee81ec499bdf8e83f6c33134014e811a3e4eb3c",
+      "timestamp": "2026-12-04T07:43:29.131006+00:00",
+      "class": "human",
+      "ai": 4.7990869937776214e-05,
+      "version": "2026-11-04-base"
+    },
+    "verify/litcrit-B/20261204T074326Z-0cfef44bf1cf4b549b4d6b3d47b181fc/000003.json": {
+      "scheme": "non-overlap",
+      "input_sha256": "9e1d749c3ac893d2045462268e38a2ed9fb6a72549dbbafdf760cfc371ece6fc",
+      "timestamp": "2026-12-04T07:43:30.129187+00:00",
+      "class": "ai",
+      "ai": 0.9999999999999999,
+      "version": "2026-11-04-base"
+    },
+    "scans/20261204T073201Z-eb965184692148c9b42f38836cc0c012/000310.json": {
+      "scheme": "non-overlap",
+      "input_sha256": "9e1d749c3ac893d2045462268e38a2ed9fb6a72549dbbafdf760cfc371ece6fc",
+      "timestamp": "2026-12-04T07:36:00.758897+00:00",
+      "class": "ai",
+      "ai": 0.9999999999999999,
+      "version": "2026-11-04-base"
+    },
+    "scans/20261204T074301Z-5048aacb36254e0192346791527c4396/000001.json": {
+      "scheme": "full",
+      "input_sha256": "af4cc020a4ba7f549554ab7a4ee81ec499bdf8e83f6c33134014e811a3e4eb3c",
+      "timestamp": "2026-12-04T07:43:03.581914+00:00",
+      "class": "human",
+      "ai": 4.7990869937776214e-05,
+      "version": "2026-11-04-base"
+    }
+  },
+  "note": "window_text removed for release; window_sha256 identifies the passage"
+}

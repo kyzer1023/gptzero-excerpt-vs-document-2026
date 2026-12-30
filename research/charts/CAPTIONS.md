@@ -1,0 +1,7 @@
+# Chart captions
+
+**fig1-excerpt-ai-ccdf.png.** Complementary cumulative distribution of excerpt AI probabilities, by window length. Each curve is the share of excerpts scoring at least as high as the value on the horizontal axis (log–log scale). Dashed lines mark 1% AI, 10% AI, and the 75% flip threshold. Of 3,935 study excerpts, 49 (1.25%) scored at least 1% AI, 8 (0.20%) at least 10%, 2 (0.05%) at least 50% and 2 (0.05%) at least 75%. Marked points are flips (2; every one is a 300-word window that ends mid-sentence).
+
+**fig2-score-shift-ccdf.png.** Complementary cumulative distribution of the absolute AI-score shift between each excerpt and its parent document, in percentage points, by window length (excerpts whose parent was scanned). Shorter windows have a heavier right tail. For 300-, 500- and 750-word windows the median absolute shifts were 0.00166, 0.000452, 0.000429 percentage points; the 95th percentiles were 0.183, 0.091, 0.0825; and the maxima were 100, 8.55, 5.08.
+
+**fig3-ending-ccdf.png.** Complementary cumulative distribution of excerpt AI probabilities, split by whether the window's last word ends a sentence (., ! or ?, optionally followed by a closing quote or bracket). All window lengths pooled; log–log scale. Windows ending at a sentence boundary: 0 of 154 at least 10% AI and 0 at least 75%. Windows ending mid-sentence: 8 of 3,781 at least 10% AI and 2 at least 75%. Marked points are flips.

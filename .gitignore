@@ -1,0 +1,11 @@
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.pyc
+research/texts/
+*.tgz
+.DS_Store
+research/texts2/
+research/collect2/cache/

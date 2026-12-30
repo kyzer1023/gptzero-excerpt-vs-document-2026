@@ -1,0 +1,49 @@
+License
+=======
+
+Code
+----
+
+The programs in this repository (including `research/scan.py`, the extractors,
+`research/analysis.py`, `research/sanitize_logs.py`, and similar scripts) are
+licensed under the MIT License.
+
+Copyright (c) 2026 Kyzer Phneh
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Data and writing
+----------------
+
+The research note, methodology, tables, original charts, the compilation of
+corpus manifests (titles, authors, years, URLs, hashes), and the sanitized
+scan logs in this repository are licensed under Creative Commons Attribution
+4.0 International (CC BY 4.0). See https://creativecommons.org/licenses/by/4.0/
+
+Notices
+-------
+
+- Extracted source texts are not included. Rebuild them from the recorded URLs
+  with the extractors. Do not assume a right to republish those texts.
+- The underlying articles, speeches and reviews named in the manifests remain
+  the property of their authors or publishers.
+- The sanitized scan logs have the submitted document text and per-sentence
+  strings removed. The scores are observations of a third-party API; they are
+  provided as research data, not as a license to the GPTZero service or its
+  models.

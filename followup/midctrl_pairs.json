@@ -1,0 +1,377 @@
+[
+ {
+  "pair_id": "p0238",
+  "stratum": "S",
+  "frame": "encyclopedic",
+  "corpus": "hunt",
+  "sid": "iep_renaissa",
+  "seg": 1,
+  "mid_start": 600,
+  "mid_words": 300,
+  "trim_words": 291,
+  "ext_words": 305,
+  "label": "iep_renaissa words 601\u2013900",
+  "control": false,
+  "mid": [
+   1,
+   "ai"
+  ],
+  "trim": [
+   0.06575899103269416,
+   "human"
+  ],
+  "ext": [
+   0.08273974953677529,
+   "human"
+  ],
+  "alt_short": [
+   0.9999999999999999,
+   "ai"
+  ],
+  "alt_short_start": 609,
+  "alt_short_words": 291,
+  "alt_short_rule": "same_end_start_later",
+  "alt_short_log": "followup/scans/20261204T132547Z-5e2e9914dea9431fbbec918150e58403/000002.json",
+  "alt_long": [
+   1,
+   "ai"
+  ],
+  "alt_long_start": 595,
+  "alt_long_words": 305,
+  "alt_long_rule": "same_end_start_earlier",
+  "alt_long_log": "followup/scans/20261204T132547Z-5e2e9914dea9431fbbec918150e58403/000003.json"
+ },
+ {
+  "pair_id": "p0448",
+  "stratum": "T",
+  "frame": "univ_press_criticism",
+  "corpus": "study",
+  "sid": "litcrit-B",
+  "seg": 0,
+  "mid_start": 3300,
+  "mid_words": 300,
+  "trim_words": 297,
+  "ext_words": 325,
+  "label": "litcrit-B words 3301\u20133600",
+  "control": false,
+  "mid": [
+   0.9999999999999999,
+   "ai"
+  ],
+  "trim": [
+   0.033862311463986904,
+   "human"
+  ],
+  "ext": [
+   0.006021526492017205,
+   "human"
+  ],
+  "alt_short": [
+   1,
+   "ai"
+  ],
+  "alt_short_start": 3303,
+  "alt_short_words": 297,
+  "alt_short_rule": "same_end_start_later",
+  "alt_short_log": "followup/scans/20261204T132547Z-5e2e9914dea9431fbbec918150e58403/000004.json",
+  "alt_long": [
+   0.2310190239954813,
+   "human"
+  ],
+  "alt_long_start": 3275,
+  "alt_long_words": 325,
+  "alt_long_rule": "same_end_start_earlier",
+  "alt_long_log": "followup/scans/20261204T132547Z-5e2e9914dea9431fbbec918150e58403/000005.json"
+ },
+ {
+  "pair_id": "p0451",
+  "stratum": "T",
+  "frame": "univ_press_criticism",
+  "corpus": "study",
+  "sid": "litcrit-A",
+  "seg": 0,
+  "mid_start": 1650,
+  "mid_words": 300,
+  "trim_words": 284,
+  "ext_words": 316,
+  "label": "litcrit-A words 1651\u20131950",
+  "control": false,
+  "mid": [
+   0.9999999999999999,
+   "ai"
+  ],
+  "trim": [
+   0.0017440358716955112,
+   "human"
+  ],
+  "ext": [
+   0.012276946724122367,
+   "human"
+  ],
+  "alt_short": [
+   0.5852368076798726,
+   "ai"
+  ],
+  "alt_short_start": 1666,
+  "alt_short_words": 284,
+  "alt_short_rule": "same_end_start_later",
+  "alt_short_log": "followup/scans/20261204T132547Z-5e2e9914dea9431fbbec918150e58403/000006.json",
+  "alt_long": [
+   0.3929358557667168,
+   "human"
+  ],
+  "alt_long_start": 1634,
+  "alt_long_words": 316,
+  "alt_long_rule": "same_end_start_earlier",
+  "alt_long_log": "followup/scans/20261204T132547Z-5e2e9914dea9431fbbec918150e58403/000007.json"
+ },
+ {
+  "pair_id": "p0456",
+  "stratum": "T",
+  "frame": "control",
+  "corpus": "study",
+  "sid": "lehman-2008-q2",
+  "seg": 0,
+  "mid_start": 750,
+  "mid_words": 300,
+  "trim_words": 293,
+  "ext_words": 313,
+  "label": "lehman-2008-q2 words 751\u20131050",
+  "control": true,
+  "mid": [
+   1,
+   "ai"
+  ],
+  "trim": [
+   0.6443531758182591,
+   "ai"
+  ],
+  "ext": [
+   0.4216880829292477,
+   "human"
+  ],
+  "alt_short": [
+   1,
+   "ai"
+  ],
+  "alt_short_start": 757,
+  "alt_short_words": 293,
+  "alt_short_rule": "same_end_start_later",
+  "alt_short_log": "followup/scans/20261204T132547Z-5e2e9914dea9431fbbec918150e58403/000009.json",
+  "alt_long": [
+   1,
+   "ai"
+  ],
+  "alt_long_start": 737,
+  "alt_long_words": 313,
+  "alt_long_rule": "same_end_start_earlier",
+  "alt_long_log": "followup/scans/20261204T132547Z-5e2e9914dea9431fbbec918150e58403/000010.json"
+ },
+ {
+  "pair_id": "p0461",
+  "stratum": "T",
+  "frame": "encyclopedic",
+  "corpus": "hunt",
+  "sid": "iep_renaissa",
+  "seg": 1,
+  "mid_start": 550,
+  "mid_words": 300,
+  "trim_words": 293,
+  "ext_words": 341,
+  "label": "iep_renaissa words 551\u2013850",
+  "control": false,
+  "mid": [
+   1,
+   "ai"
+  ],
+  "trim": [
+   0.12258330933860985,
+   "human"
+  ],
+  "ext": [
+   0.1689353956388815,
+   "human"
+  ],
+  "alt_short": [
+   0.4854953351057565,
+   "human"
+  ],
+  "alt_short_start": 557,
+  "alt_short_words": 293,
+  "alt_short_rule": "same_end_start_later",
+  "alt_short_log": "followup/scans/20261204T132547Z-5e2e9914dea9431fbbec918150e58403/000011.json",
+  "alt_long": [
+   0.5133201558460249,
+   "ai"
+  ],
+  "alt_long_start": 509,
+  "alt_long_words": 341,
+  "alt_long_rule": "same_end_start_earlier",
+  "alt_long_log": "followup/scans/20261204T132547Z-5e2e9914dea9431fbbec918150e58403/000012.json"
+ },
+ {
+  "pair_id": "p0464",
+  "stratum": "T",
+  "frame": "iep",
+  "corpus": "hunt",
+  "sid": "ficino",
+  "seg": 0,
+  "mid_start": 0,
+  "mid_words": 300,
+  "trim_words": 278,
+  "ext_words": 312,
+  "label": "ficino words 1\u2013300",
+  "control": false,
+  "mid": [
+   1,
+   "ai"
+  ],
+  "trim": [
+   0.0031253894794417204,
+   "human"
+  ],
+  "ext": [
+   0.0005036168128763807,
+   "human"
+  ],
+  "alt_short": [
+   0.3527750911103291,
+   "human"
+  ],
+  "alt_short_start": 22,
+  "alt_short_words": 278,
+  "alt_short_rule": "same_end_start_later",
+  "alt_short_log": "followup/scans/20261204T132547Z-5e2e9914dea9431fbbec918150e58403/000013.json",
+  "alt_long": [
+   0.00824019718561591,
+   "human"
+  ],
+  "alt_long_start": 1,
+  "alt_long_words": 312,
+  "alt_long_rule": "fallback_min_k_same_length",
+  "alt_long_log": "followup/scans/20261204T132547Z-5e2e9914dea9431fbbec918150e58403/000014.json"
+ },
+ {
+  "pair_id": "p0472",
+  "stratum": "T",
+  "frame": "oe_anglo",
+  "corpus": "hunt",
+  "sid": "lisa_7016",
+  "seg": 4,
+  "mid_start": 0,
+  "mid_words": 300,
+  "trim_words": 295,
+  "ext_words": 336,
+  "label": "lisa_7016 words 1\u2013300",
+  "control": false,
+  "mid": [
+   1,
+   "ai"
+  ],
+  "trim": [
+   0.004384775589863351,
+   "human"
+  ],
+  "ext": [
+   0.027600276759954925,
+   "human"
+  ],
+  "alt_short": [
+   0.9999999999999999,
+   "ai"
+  ],
+  "alt_short_start": 5,
+  "alt_short_words": 295,
+  "alt_short_rule": "same_end_start_later",
+  "alt_short_log": "followup/scans/20261204T132547Z-5e2e9914dea9431fbbec918150e58403/000016.json",
+  "alt_long": [
+   0.05924139272060757,
+   "human"
+  ],
+  "alt_long_start": 1,
+  "alt_long_words": 336,
+  "alt_long_rule": "fallback_min_k_same_length",
+  "alt_long_log": "followup/scans/20261204T132547Z-5e2e9914dea9431fbbec918150e58403/000017.json"
+ },
+ {
+  "pair_id": "p0474",
+  "stratum": "T",
+  "frame": "oe_anglo",
+  "corpus": "hunt",
+  "sid": "lisa_7016",
+  "seg": 4,
+  "mid_start": 178,
+  "mid_words": 300,
+  "trim_words": 295,
+  "ext_words": null,
+  "label": "lisa_7016 words 179\u2013478",
+  "control": false,
+  "mid": [
+   1,
+   "ai"
+  ],
+  "trim": [
+   0.07727861888305199,
+   "human"
+  ],
+  "ext": null,
+  "alt_short": [
+   1,
+   "ai"
+  ],
+  "alt_short_start": 183,
+  "alt_short_words": 295,
+  "alt_short_rule": "same_end_start_later",
+  "alt_short_log": "followup/scans/20261204T132547Z-5e2e9914dea9431fbbec918150e58403/000018.json",
+  "alt_long": [
+   1,
+   "ai"
+  ],
+  "alt_long_start": 173,
+  "alt_long_words": 305,
+  "alt_long_rule": "no_ext_lengthen_by_trim_delta",
+  "alt_long_log": "followup/scans/20261204T132547Z-5e2e9914dea9431fbbec918150e58403/000019.json"
+ },
+ {
+  "pair_id": "p0475",
+  "stratum": "T",
+  "frame": "oe_anglo",
+  "corpus": "hunt",
+  "sid": "lisa_7016",
+  "seg": 4,
+  "mid_start": 50,
+  "mid_words": 300,
+  "trim_words": 286,
+  "ext_words": 305,
+  "label": "lisa_7016 words 51\u2013350",
+  "control": false,
+  "mid": [
+   1,
+   "ai"
+  ],
+  "trim": [
+   0.22963404454945077,
+   "human"
+  ],
+  "ext": [
+   0.032607369879108984,
+   "human"
+  ],
+  "alt_short": [
+   0.396201844877336,
+   "human"
+  ],
+  "alt_short_start": 64,
+  "alt_short_words": 286,
+  "alt_short_rule": "same_end_start_later",
+  "alt_short_log": "followup/scans/20261204T132547Z-5e2e9914dea9431fbbec918150e58403/000020.json",
+  "alt_long": [
+   1,
+   "ai"
+  ],
+  "alt_long_start": 45,
+  "alt_long_words": 305,
+  "alt_long_rule": "same_end_start_earlier",
+  "alt_long_log": "followup/scans/20261204T132547Z-5e2e9914dea9431fbbec918150e58403/000021.json"
+ }
+]

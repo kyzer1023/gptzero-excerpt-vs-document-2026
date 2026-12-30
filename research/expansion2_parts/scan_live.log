@@ -1,0 +1,54 @@
+Run logs: scans/20261204T071439Z-043631023ac74536b3729cbec5f77ba1/
+credits_left at start: 1,599,632
+Starting scheme full...
+credits_left before non-overlap: 1,566,721
+Starting scheme non-overlap...
+progress: 25/1819 predictions, estimated credits_left 1,563,471
+progress: 50/1819 predictions, estimated credits_left 1,552,771
+progress: 75/1819 predictions, estimated credits_left 1,542,071
+progress: 100/1819 predictions, estimated credits_left 1,531,171
+progress: 125/1819 predictions, estimated credits_left 1,520,671
+progress: 150/1819 predictions, estimated credits_left 1,509,771
+progress: 175/1819 predictions, estimated credits_left 1,498,621
+progress: 200/1819 predictions, estimated credits_left 1,487,921
+progress: 225/1819 predictions, estimated credits_left 1,477,021
+progress: 250/1819 predictions, estimated credits_left 1,466,121
+progress: 275/1819 predictions, estimated credits_left 1,454,971
+progress: 300/1819 predictions, estimated credits_left 1,444,271
+progress: 325/1819 predictions, estimated credits_left 1,432,871
+progress: 350/1819 predictions, estimated credits_left 1,421,721
+progress: 375/1819 predictions, estimated credits_left 1,411,021
+progress: 400/1819 predictions, estimated credits_left 1,400,121
+progress: 425/1819 predictions, estimated credits_left 1,388,721
+progress: 450/1819 predictions, estimated credits_left 1,377,821
+progress: 475/1819 predictions, estimated credits_left 1,366,871
+progress: 500/1819 predictions, estimated credits_left 1,357,071
+progress: 525/1819 predictions, estimated credits_left 1,345,771
+progress: 550/1819 predictions, estimated credits_left 1,334,121
+progress: 575/1819 predictions, estimated credits_left 1,323,621
+progress: 600/1819 predictions, estimated credits_left 1,312,271
+progress: 625/1819 predictions, estimated credits_left 1,301,871
+progress: 650/1819 predictions, estimated credits_left 1,289,771
+progress: 675/1819 predictions, estimated credits_left 1,278,871
+progress: 700/1819 predictions, estimated credits_left 1,268,371
+progress: 725/1819 predictions, estimated credits_left 1,257,671
+progress: 750/1819 predictions, estimated credits_left 1,245,671
+progress: 775/1819 predictions, estimated credits_left 1,238,171
+progress: 800/1819 predictions, estimated credits_left 1,223,171
+progress: 825/1819 predictions, estimated credits_left 1,212,021
+progress: 850/1819 predictions, estimated credits_left 1,203,321
+progress: 875/1819 predictions, estimated credits_left 1,189,771
+progress: 900/1819 predictions, estimated credits_left 1,179,471
+progress: 925/1819 predictions, estimated credits_left 1,168,771
+progress: 950/1819 predictions, estimated credits_left 1,157,521
+progress: 975/1819 predictions, estimated credits_left 1,144,971
+progress: 1000/1819 predictions, estimated credits_left 1,134,471
+progress: 1025/1819 predictions, estimated credits_left 1,123,571
+progress: 1050/1819 predictions, estimated credits_left 1,112,421
+progress: 1075/1819 predictions, estimated credits_left 1,101,471
+progress: 1100/1819 predictions, estimated credits_left 1,090,321
+progress: 1125/1819 predictions, estimated credits_left 1,079,171
+progress: 1150/1819 predictions, estimated credits_left 1,068,471
+progress: 1175/1819 predictions, estimated credits_left 1,057,771
+progress: 1200/1819 predictions, estimated credits_left 1,048,771
+Error: Unsuccessful response for /v2/predict/text (HTTP 502). See the run log.

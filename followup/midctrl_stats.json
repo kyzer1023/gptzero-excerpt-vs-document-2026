@@ -1,0 +1,164 @@
+{
+ "n": 9,
+ "rates_075": {
+  "mid": {
+   "n": 9,
+   "k": 9,
+   "rate": 1.0,
+   "wilson95": [
+    0.700854951580456,
+    1.0
+   ]
+  },
+  "alt_short": {
+   "n": 9,
+   "k": 5,
+   "rate": 0.5555555555555556,
+   "wilson95": [
+    0.26665129349549305,
+    0.8112214789023354
+   ]
+  },
+  "trim": {
+   "n": 9,
+   "k": 0,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.2991450484195441
+   ]
+  },
+  "alt_long": {
+   "n": 9,
+   "k": 4,
+   "rate": 0.4444444444444444,
+   "wilson95": [
+    0.18877852109766458,
+    0.7333487065045069
+   ]
+  },
+  "ext": {
+   "n": 8,
+   "k": 0,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.32440756488388023
+   ]
+  }
+ },
+ "mcnemar_075": {
+  "alt_short_vs_trim": {
+   "n": 9,
+   "both_event": 0,
+   "a_only": 5,
+   "b_only": 0,
+   "neither": 4,
+   "mcnemar_exact_p": 0.0625
+  },
+  "alt_long_vs_ext": {
+   "n": 8,
+   "both_event": 0,
+   "a_only": 3,
+   "b_only": 0,
+   "neither": 5,
+   "mcnemar_exact_p": 0.25
+  },
+  "mid_vs_alt_short": {
+   "n": 9,
+   "both_event": 5,
+   "a_only": 4,
+   "b_only": 0,
+   "neither": 0,
+   "mcnemar_exact_p": 0.125
+  },
+  "mid_vs_alt_long": {
+   "n": 9,
+   "both_event": 4,
+   "a_only": 5,
+   "b_only": 0,
+   "neither": 0,
+   "mcnemar_exact_p": 0.0625
+  }
+ },
+ "signs": {
+  "alt_short_gt_trim": {
+   "n": 9,
+   "greater": 9,
+   "less": 0,
+   "tie": 0,
+   "exact_p": 0.00390625
+  },
+  "alt_long_gt_ext": {
+   "n": 8,
+   "greater": 8,
+   "less": 0,
+   "tie": 0,
+   "exact_p": 0.0078125
+  },
+  "mid_gt_alt_short": {
+   "n": 9,
+   "greater": 6,
+   "less": 1,
+   "tie": 2,
+   "exact_p": 0.125
+  },
+  "mid_gt_alt_long": {
+   "n": 9,
+   "greater": 5,
+   "less": 0,
+   "tie": 4,
+   "exact_p": 0.0625
+  },
+  "preferred_alt_long_gt_ext": {
+   "n": 6,
+   "greater": 6,
+   "less": 0,
+   "tie": 0,
+   "exact_p": 0.03125
+  }
+ },
+ "median_ratio": {
+  "alt_short_over_trim": 15.207045976463027,
+  "alt_long_over_ext": 14.224063398212976
+ },
+ "n_either_alt_event": 6,
+ "n_both_alt_below": 3,
+ "preferred_same_end_alt_long_rate": {
+  "n": 7,
+  "k": 4,
+  "rate": 0.5714285714285714,
+  "wilson95": [
+   0.2504583645276572,
+   0.8417801447485304
+  ]
+ },
+ "fallback_different_end": [
+  {
+   "pair_id": "p0464",
+   "sid": "ficino",
+   "rule": "fallback_min_k_same_length",
+   "alt_long": [
+    0.00824019718561591,
+    "human"
+   ],
+   "ext": [
+    0.0005036168128763807,
+    "human"
+   ]
+  },
+  {
+   "pair_id": "p0472",
+   "sid": "lisa_7016",
+   "rule": "fallback_min_k_same_length",
+   "alt_long": [
+    0.05924139272060757,
+    "human"
+   ],
+   "ext": [
+    0.027600276759954925,
+    "human"
+   ]
+  }
+ ]
+}
